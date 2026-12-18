@@ -1,0 +1,6 @@
+Integer value: 10
+Double value: 25.5
+String value: Hello Java
+Object value: 100
+Double value: 10.5
+Integer value: 65
