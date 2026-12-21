@@ -1,97 +1,213 @@
+# oopsj-microproject-31
+
+Micro project on Overloaded Display Method
+
 # Overloaded Display Method
 
-## 1. About the Project
-The Overloaded Display Method is a Java mini project that demonstrates the concept of **Method Overloading** and **Compile-Time Polymorphism**.
+## OOP with Java – Micro-Project
 
-In this program, the same method name `display()` is used with different parameter types such as `int`, `double`, `String`, and `Object`.
+**Course Code:** 1BCS302
+**Project Title:** Overloaded Display Method
+**Difficulty Level:** Easy
 
-## 2. Objectives
-- To understand the concept of method overloading.
+---
+
+## 1. Team Details
+
+| Name                          | USN        | GitHub Username        |
+| ----------------------------- | ---------- | ---------------------- |
+| Vinay Basavaraj Doddanagoudra | 2BL25CS173 | vinaydoddanagoudra-hue |
+
+---
+
+## 2. Problem Statement
+
+The objective of this project is to develop a Java application that demonstrates the concept of Method Overloading and Compile-Time Polymorphism.
+
+The program uses the same method name `display()` with different parameter types such as int, double, String, and Object.
+
+The program performs the following operations:
+
+1. Displays an integer value using the display() method.
+2. Displays a double value using the display() method.
+3. Displays a string using the display() method.
+4. Displays an object using the display() method.
+5. Demonstrates type promotion in Java.
+
+The compiler automatically selects the appropriate overloaded method based on the argument type during compilation.
+
+---
+
+## 3. Objectives
+
+- To understand the concept of method overloading in Java.
 - To use the same method name with different parameters.
 - To understand compile-time polymorphism.
 - To demonstrate type promotion in Java.
 - To understand how Java selects the appropriate overloaded method.
+- To develop a simple Java application.
 
-## 3. Technologies Used
-- Programming Language: Java
-- Software: Visual Studio Code
-- JDK: Java Development Kit (JDK 8 or higher)
+---
 
 ## 4. Concepts Used
-1. **Method Overloading:** Defining multiple methods with the same name but different parameters.
-2. **Compile-Time Polymorphism:** The compiler selects the appropriate method during compilation.
-3. **Type Promotion:** Converting a smaller data type into a compatible larger data type.
-4. **Inheritance Relationship:** The Integer class is a subclass of Object.
+
+| Concept                   | Description                                                            | Implemented In    |
+| ------------------------- | ---------------------------------------------------------------------- | ----------------- |
+| Method Overloading        | Defining multiple methods with the same name but different parameters. | DisplayDemo.java  |
+| Compile-Time Polymorphism | The compiler selects the appropriate method during compilation.        | display() methods |
+| Type Promotion            | Converting a smaller data type into a compatible larger data type.     | Method calls      |
+| Inheritance               | Integer class is a subclass of Object.                                 | display(Object a) |
+| Methods                   | Separates different display operations into reusable methods.          | DisplayDemo.java  |
+| Class and Objects         | Organizes the application using a Java class.                          | DisplayDemo.java  |
+
+---
 
 ## 5. Project Structure
 
 ```text
 Overloaded-Display-Method/
 │
+├── README.md
+│
 ├── src/
 │   └── DisplayDemo.java
 │
 ├── output.txt
-├── README.md
+│
 └── .gitignore
 ```
 
-## 6. Program Description
+---
 
-The program defines four overloaded methods named `display()`:
+## 6. Description of Java Files
+
+### DisplayDemo.java
+
+This is the main Java class of the project.
+
+Responsibilities:
+
+- Defines four overloaded methods named display().
+- Displays integer values.
+- Displays double values.
+- Displays string values.
+- Displays object values.
+- Demonstrates type promotion and method selection.
+
+### Overloaded Methods
 
 - `display(int a)` – Displays an integer value.
 - `display(double a)` – Displays a double value.
 - `display(String a)` – Displays a string value.
 - `display(Object a)` – Displays an object value.
 
-The main method calls these methods using different types of arguments to demonstrate method overloading.
+---
 
-## 7. How to Run the Program
+## 7. How to Compile and Run
 
-1. Install Java JDK.
-2. Open the project folder in Visual Studio Code.
-3. Open the terminal.
-4. Navigate to the src folder.
+### Requirements
 
-```bash
+- Java Development Kit (JDK 8 or higher).
+- Visual Studio Code or any Java-supported IDE.
+- Windows PowerShell or Command Prompt.
+
+### Step 1: Open the project folder
+
+Open the terminal inside the main project directory.
+
+### Step 2: Navigate to the src folder
+
+```powershell
 cd src
 ```
 
-5. Compile the Java program.
+### Step 3: Compile the Java file
 
-```bash
+```powershell
 javac DisplayDemo.java
 ```
 
-6. Execute the program.
+### Step 4: Execute the program
 
-```bash
+```powershell
 java DisplayDemo
 ```
 
-## 8. Output
+---
+
+## 8. Sample Input and Expected Output
+
+### Test Case 1: Integer Value
+
+**Input:** 10
+
+**Expected Output:**
 
 ```text
 Integer value: 10
+```
+
+### Test Case 2: Double Value
+
+**Input:** 25.5
+
+**Expected Output:**
+
+```text
 Double value: 25.5
+```
+
+### Test Case 3: String Value
+
+**Input:** Hello Java
+
+**Expected Output:**
+
+```text
 String value: Hello Java
+```
+
+### Test Case 4: Object Value
+
+**Input:** 100
+
+**Expected Output:**
+
+```text
 Object value: 100
+```
+
+### Test Case 5: Type Promotion
+
+**Expected Output:**
+
+```text
 Double value: 10.5
 Integer value: 65
 ```
 
-## 9. Result
+---
 
-The program was executed successfully and demonstrated method overloading in Java. It showed how the compiler selects the appropriate method based on the argument type.
+## 9. Features of the Project
+
+- Demonstrates method overloading using the same method name.
+- Uses different parameter types.
+- Demonstrates compile-time polymorphism.
+- Shows type promotion in Java.
+- Explains how the compiler selects overloaded methods.
+- Uses simple and reusable methods.
+
+---
 
 ## 10. Conclusion
 
-This project helps us understand method overloading and compile-time polymorphism in Java. It also demonstrates type promotion and method selection based on different argument types.
+The Overloaded Display Method project demonstrates the concept of method overloading in Java.
 
-## 11. Author
+Through this project, we learned how to define multiple methods with the same name but different parameters. We also understood compile-time polymorphism, type promotion, and how Java selects the appropriate overloaded method.
 
-**Name:** Vinay Basavaraj Doddanagoudra  
-**USN:** 2BL25CS173  
-**Department:** Computer Science and Engineering  
-**College:** BLDEA's V.P. Dr. P.G. Halakatti College of Engineering and Technology, Vijayapur
+This project improved our understanding of Java methods and object-oriented programming concepts.
+
+---
+
+**Project:** Overloaded Display Method
+**Course:** OOP with Java (1BCS302)
